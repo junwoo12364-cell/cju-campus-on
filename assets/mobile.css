@@ -1,0 +1,270 @@
+/*1. PC 기본 설정*/
+
+/* 모바일 전용 요소 숨기기 */
+.st-key-mobile_nav,
+.st-key-home_cards,
+.st-key-weekly_timetable,
+.st-key-mobile_brand,
+.mobile-home-brand {
+    display: none !important;
+}
+
+/* PC 사이드바 접힘 처리 */
+@media screen and (min-width: 769px) {
+    [data-testid="stSidebar"][data-collapsed="true"],
+    [data-testid="stSidebar"][aria-expanded="false"] {
+        display: none !important;
+        width: 0 !important;
+        min-width: 0 !important;
+        max-width: 0 !important;
+        border: none !important;
+        overflow: hidden !important;
+    }
+}
+
+/*2. 모바일 기본 화면*/
+
+@media screen and (max-width: 768px) {
+
+    /* 화면 여백 */
+    .block-container,
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 3.5rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+        padding-bottom: 110px !important;
+    }
+
+    /* 제목 크기 */
+    h1 {
+        font-size: 1.8rem !important;
+    }
+
+    h2 {
+        font-size: 1.4rem !important;
+    }
+
+    h3 {
+        font-size: 1.1rem !important;
+    }
+
+    /* 가로 배치 기본 세로 전환 */
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: 0.8rem !important;
+    }
+
+    [data-testid="stHorizontalBlock"] > :is(
+        [data-testid="stColumn"],
+        [data-testid="column"]
+    ) {
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* 버튼 및 입력창 */
+    .stButton button {
+        width: 100% !important;
+        min-height: 44px !important;
+        border-radius: 10px !important;
+        font-size: 15px !important;
+    }
+
+    input,
+    textarea {
+        font-size: 16px !important;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*3. 사이드바 및 PC 전용 요소*/
+
+    [data-testid="stSidebar"],
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="collapsedControl"],
+    [data-testid="stExpandSidebarButton"] {
+        display: none !important;
+    }
+
+    .st-key-desktop_home_cards,
+    .st-key-desktop_timetable {
+        display: none !important;
+    }
+
+    /* 모바일 전용 요소 표시 */
+    .st-key-home_cards,
+    .st-key-weekly_timetable,
+    .st-key-mobile_brand {
+        display: flex !important;
+    }
+
+    /*4. 하단 모바일 메뉴*/
+
+    .st-key-mobile_nav {
+        display: flex !important;
+        position: fixed !important;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        z-index: 99999;
+
+        background: #191822;
+        border-top: 1px solid #40394F;
+
+        padding: 8px 4px;
+        padding-bottom: calc(8px + env(safe-area-inset-bottom));
+
+        box-shadow: 0 -4px 15px #00000030;
+    }
+
+    .st-key-mobile_nav [data-testid="stHorizontalBlock"] {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        gap: 0 !important;
+    }
+
+    .st-key-mobile_nav :is(
+        [data-testid="stColumn"],
+        [data-testid="column"]
+    ) {
+        flex: 1 1 0% !important;
+        width: 20% !important;
+        min-width: 0 !important;
+    }
+
+    .st-key-mobile_nav a {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center;
+
+        color: #C4B5FD !important;
+
+        min-height: 48px;
+        padding: 6px 0 !important;
+        gap: 4px;
+    }
+
+    .st-key-mobile_nav p {
+        font-size: 11px !important;
+        white-space: nowrap;
+        margin: 0 !important;
+    }
+
+    /*5. 홈 화면 2열 카드*/
+
+    .st-key-home_cards [data-testid="stHorizontalBlock"] {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+    }
+
+    .st-key-home_cards :is(
+        [data-testid="stColumn"],
+        [data-testid="column"]
+    ) {
+        flex: 0 0 calc(50% - 6px) !important;
+        width: calc(50% - 6px) !important;
+        min-width: 0 !important;
+    }
+
+    .st-key-home_cards .feature-card {
+        min-height: 150px;
+        padding: 14px;
+        text-align: center;
+    }
+
+    .st-key-home_cards .feature-icon {
+        font-size: 1.8rem;
+        margin-bottom: 8px;
+    }
+
+    .st-key-home_cards .feature-title {
+        font-size: 1rem;
+    }
+
+    .st-key-home_cards .feature-desc {
+        font-size: 0.8rem;
+    }
+
+    /*6. 학교 로고 및 배너 */
+
+    .mobile-home-brand {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+
+        padding: 0 !important;
+        margin: 0 !important;
+        border: none !important;
+    }
+
+    .mobile-home-brand img {
+        width: 100% !important;
+        height: auto !important;
+        border-radius: 0 !important;
+        object-fit: contain;
+    }
+
+    .university-name {
+        font-size: 23px;
+        font-weight: 800;
+        color: #FFFFFF;
+        letter-spacing: 1px;
+    }
+
+    .university-english {
+        font-size: 10px;
+        font-weight: 600;
+        color: #C9C5D5;
+        letter-spacing: 0.8px;
+    }
+
+    [data-testid="stMainBlockContainer"]:has(.mobile-home-brand) {
+        padding-top: 0.5rem !important;
+    }
+
+
+    /* 7. 캠퍼스 지도*/
+
+    .st-key-campus_map_view iframe {
+        width: 100% !important;
+        height: 55dvh !important;
+    }
+
+    .st-key-campus_map_view [data-testid="stCustomComponentV1"] {
+        height: 55dvh !important;
+    }
+
+    /* 8. 강의 목록 페이지네이션 */
+
+    .st-key-course_pagination [data-testid="stHorizontalBlock"] {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        gap: 4px !important;
+    }
+
+    .st-key-course_pagination :is(
+        [data-testid="stColumn"],
+        [data-testid="column"]
+    ) {
+        flex: 1 1 0% !important;
+        width: auto !important;
+        min-width: 0 !important;
+    }
+
+    .st-key-course_pagination button {
+        min-width: 0 !important;
+        padding: 4px !important;
+        font-size: 14px !important;
+        min-height: 44px !important;
+    }
+}

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 5rem !important;
+}
+
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.sidebar-school-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 0;
+    margin-bottom: 12px;
+}
+
+.sidebar-school-logo {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    object-fit: contain;
+    border-radius: 50%;
+    background: transparent;
+}
+
+.sidebar-school-name {
+    color: #FFFFFF;
+    font-size: 21px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.sidebar-school-eng {
+    color: #D5DBE8;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.st-key-course_pagination button p {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+}
