@@ -1,0 +1,463 @@
+/* 1. 기본 화면 */
+:root {
+    color-scheme: light;
+}
+
+.stApp {
+    background: #F3F6FA;
+    color: #1E304A;
+}
+
+[data-testid="stHeader"] {
+    background: #F3F6FA !important;
+}
+
+h1, h2, h3 {
+    color: #1E304A !important;
+    letter-spacing: -0.035em;
+}
+
+a {
+    color: #2167B3 !important;
+}
+
+hr {
+    border-color: #DCE5F3 !important;
+    opacity: 1 !important;
+}
+
+/* 2. 홈 화면 */
+.eyebrow {
+    color: #2167B3;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    margin-bottom: .6rem;
+}
+
+.hero-copy {
+    color: #68788F;
+    font-size: 1.12rem;
+    margin-top: -.3rem;
+}
+
+.feature-card, .notice-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE5F3;
+    border-radius: 18px;
+    padding: 1.35rem;
+    min-height: 190px;
+    margin-bottom: .65rem;
+}
+
+.feature-title {
+    color: #1E304A;
+    font-size: 1.12rem;
+    font-weight: 800;
+    margin-bottom: .55rem;
+}
+
+.feature-desc {
+    color: #68788F;
+    line-height: 1.6;
+    font-size: .92rem;
+}
+
+.notice-card {
+    min-height: auto;
+    margin-top: 1.4rem;
+    padding: 1.5rem 1.7rem;
+}
+
+.notice-title {
+    color: #2167B3;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    margin-bottom: .65rem;
+}
+
+.notice-text {
+    color: #1E304A;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: .45rem;
+}
+
+.notice-sub {
+    color: #68788F;
+    font-size: .86rem;
+    line-height: 1.6;
+}
+
+[data-testid="stMain"] .stPageLink a,
+[data-testid="stMain"] .stPageLink a p,
+[data-testid="stMain"] .stPageLink a span,
+[data-testid="stMain"] .stPageLink a svg {
+    color: #2167B3 !important;
+}
+
+[data-testid="stMain"] .stPageLink a:hover {
+    background: #E3EDFA !important;
+}
+
+/* 3. 버튼 */
+:is(.stButton, .stFormSubmitButton) > button {
+    background: #2167B3;
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 700;
+    min-height: 2.7rem;
+}
+
+:is(.stButton, .stFormSubmitButton) > button:hover {
+    background: #164E90;
+    color: #FFFFFF;
+    border: 0;
+}
+
+[data-testid="stBaseButton-secondary"],
+.stPageLink a {
+    border-radius: 10px;
+}
+
+/* 4. 사이드바 */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #102E59, #0C2041);
+    border-right: 1px solid #25466E;
+}
+
+[data-testid="stSidebar"] :is(h1, h2, h3, p, a) {
+    color: #FFFFFF !important;
+}
+
+/* 5. PC 전용 디자인 */
+@media (min-width: 769px) {
+    section[data-testid="stSidebar"] {
+        width: 340px !important;
+        min-width: 340px !important;
+    }
+}
+
+@media screen and (min-width: 769px) {
+    :is(
+        [data-testid="stSidebarCollapsedControl"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"]
+    ) {
+        background: #2167B3 !important;
+        color: #FFFFFF !important;
+        border-radius: 10px !important;
+    }
+
+    :is(
+        [data-testid="stSidebarCollapsedControl"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"]
+    ) * {
+        color: #FFFFFF !important;
+    }
+}
+
+/* 6. 모바일 전용 디자인 */
+@media screen and (max-width: 768px) {
+    .stApp .st-key-mobile_nav {
+        background: #FFFFFF !important;
+        border-top: 1px solid #DCE5F3 !important;
+    }
+
+    .stApp .st-key-mobile_nav a {
+        color: #2167B3 !important;
+    }
+
+    [data-testid="stMainBlockContainer"]:has(.mobile-home-brand.mobile-light-brand) {
+        padding-top: 4rem !important;
+    }
+
+    .mobile-home-brand.mobile-light-brand {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 0 18px !important;
+        border-bottom: 1px solid #DCE5F3 !important;
+    }
+
+    .mobile-home-brand.mobile-light-brand img {
+        width: 48px !important;
+        height: 48px !important;
+        object-fit: contain;
+    }
+
+    .mobile-light-brand .university-name {
+        color: #1E304A !important;
+        font-size: 23px;
+        font-weight: 800;
+    }
+
+    .mobile-light-brand .university-english {
+        color: #2167B3 !important;
+        font-size: 10px;
+    }
+}
+
+/* 7. 입력창 공통 스타일 */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p {
+    color: #1E304A !important;
+}
+
+:is(
+    [data-testid="stTextInput"],
+    [data-testid="stTimeInput"],
+    [data-testid="stNumberInput"]
+) input {
+    color: #1E304A !important;
+    -webkit-text-fill-color: #1E304A !important;
+    background: #FFFFFF !important;
+}
+
+/* 8. 검색창 */
+[data-testid="stTextInput"] input::placeholder {
+    color: #8492A6 !important;
+    -webkit-text-fill-color: #8492A6 !important;
+    opacity: 1;
+}
+
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stTextInputRootElement"] {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+[data-testid="stTextInput"] [data-baseweb="base-input"],
+[data-testid="stTextInput"] input {
+    background: #FFFFFF !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+[data-testid="stTextInput"] [data-baseweb="base-input"] {
+    border-radius: 10px !important;
+}
+
+[data-testid="stTextInput"] input {
+    border-radius: 10px;
+}
+
+[data-testid="stTextInput"] [data-baseweb="input"]:focus-within,
+[data-testid="stTextInputRootElement"]:focus-within {
+    border-color: #2167B3 !important;
+    box-shadow: 0 0 0 1px #2167B3 !important;
+}
+
+/* 9. 선택창 */
+[data-testid="stSelectbox"] > div > div {
+    background: #FFFFFF;
+    border-color: #DAE3EE;
+    color: #1E304A;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"],
+[data-testid="stSelectbox"] [data-baseweb="select"] * {
+    color: #1E304A !important;
+}
+
+[data-testid="stSelectbox"] * {
+    color: #1E304A !important;
+    -webkit-text-fill-color: #1E304A !important;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"]:focus-within > div {
+    border-color: #2167B3 !important;
+}
+
+[data-baseweb="popover"] [role="listbox"] {
+    background: #FFFFFF !important;
+}
+
+[data-baseweb="popover"] [role="option"] {
+    background: #FFFFFF !important;
+    color: #1E304A !important;
+}
+
+[data-baseweb="popover"] [role="option"]:hover,
+[data-baseweb="popover"] [role="option"][aria-selected="true"] {
+    background: #E3EDFA !important;
+}
+
+/* 10. 라디오 버튼 */
+[data-testid="stRadio"] label,
+[data-testid="stRadio"] label p {
+    color: #1E304A !important;
+}
+
+[data-testid="stRadioOption"] > div > div:first-child {
+    background: #FFFFFF !important;
+    border: 1px solid #A9BDD6 !important;
+}
+
+[data-testid="stRadioOption"][data-selected="true"] > div > div:first-child {
+    background: #2167B3 !important;
+    border-color: #2167B3 !important;
+}
+
+[data-testid="stRadioOption"][data-selected="true"] > div > div:first-child > div {
+    background: #FFFFFF !important;
+}
+
+/* 11. 시간 입력창 */
+[data-testid="stTimeInput"] input {
+    background-color: #FFFFFF !important;
+    color: #1E304A !important;
+    -webkit-text-fill-color: #1E304A !important;
+    border: 1px solid #DAE3EE !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stTimeInput"] [data-baseweb="input"],
+[data-testid="stTimeInput"] [data-baseweb="base-input"] {
+    background-color: #FFFFFF !important;
+}
+
+[data-testid="stTimeInputTimeDisplay"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #DAE3EE !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stTimeInputTimeDisplay"] [data-type] {
+    color: #1E304A !important;
+}
+
+[data-testid="stTimeInputTimeDisplay"]:focus-within {
+    border-color: #2167B3 !important;
+}
+
+[data-testid="stTimeInputTimeDisplay"] [data-focused] {
+    background: #2167B3 !important;
+    color: #FFFFFF !important;
+}
+
+/* 12. 공통 카드 */
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stVerticalBlock"][border="true"],
+[class*="st-key-course_card_"],
+[class*="st-key-registered_card_"] {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    border-radius: 14px !important;
+}
+
+[class*="st-key-registered_card_"] {
+    padding: 16px !important;
+}
+
+/* 13. 안내창 */
+.stAlert {
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] {
+    background: #E8F1FC !important;
+    border: 1px solid #D5E4F5 !important;
+}
+
+[data-testid="stAlert"] p {
+    color: #2167B3 !important;
+}
+
+/* 정보 안내 */
+[data-testid="stAlert"] [data-baseweb="notification"]:has([data-testid="stAlertContentInfo"]),
+[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) {
+    background: #E6F0FC !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentInfo"]),
+[data-testid="stAlertContentInfo"] {
+    background-color: #E6F0FC !important;
+    color: #2167B3 !important;
+}
+
+[data-testid="stAlertContentInfo"] p {
+    color: #2167B3 !important;
+}
+
+/* 성공 안내 */
+[data-testid="stAlertContentSuccess"] {
+    color: #2167B3 !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stAlertContentSuccess"] p {
+    color: #2167B3 !important;
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) {
+    background: #EAF6EF !important;
+    border: 1px solid #C9E5D5 !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"])
+:is([data-baseweb="notification"], [data-testid="stAlertContainer"]),
+[data-testid="stAlertContentSuccess"] {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stAlert"] [data-testid="stAlertContentSuccess"],
+[data-testid="stAlert"] [data-testid="stAlertContentSuccess"] p {
+    color: #176045 !important;
+}
+
+/* 14. 빈 강의실 검색 */
+.st-key-free_room_search_box,
+.st-key-manual_room_search_box {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+    box-shadow: 0 2px 8px rgba(30, 48, 74, 0.04) !important;
+}
+
+[data-testid="stColumn"] [data-testid="stVerticalBlock"]:has(.empty-room-status):not(:has(
+    [data-testid="stVerticalBlock"] .empty-room-status
+)) {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    border-radius: 12px !important;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.empty-room-status {
+    color: #176045 !important;
+    font-weight: 600;
+}
+
+/* 15. 시간표 페이지네이션 */
+.st-key-course_pagination button[kind="secondary"] {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5F3 !important;
+    color: #2167B3 !important;
+}
+
+.st-key-course_pagination button[kind="secondary"] p {
+    color: #2167B3 !important;
+}

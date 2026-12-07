@@ -1,0 +1,217 @@
+/* 1. 기본 화면 */
+:root {
+    color-scheme: dark;
+}
+
+.stApp {
+    background: #111018;
+    color: #FFFFFF;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF !important;
+    letter-spacing: -0.035em;
+}
+
+a {
+    color: #C4B5FD !important;
+}
+
+/* 2. 홈 화면 */
+.eyebrow {
+    color: #B9A5FF;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    margin-bottom: .6rem;
+}
+
+.hero-copy {
+    color: #B9B4C6;
+    font-size: 1.12rem;
+    margin-top: -.3rem;
+}
+
+.feature-card, .notice-card {
+    background: linear-gradient(145deg, #211C30, #191624);
+    border: 1px solid #39304D;
+    border-radius: 18px;
+    padding: 1.35rem;
+    min-height: 190px;
+    margin-bottom: .65rem;
+}
+
+.feature-title {
+    font-size: 1.12rem;
+    font-weight: 800;
+    margin-bottom: .55rem;
+    color: #FFFFFF;
+}
+
+.feature-desc {
+    color: #B5AEC3;
+    line-height: 1.6;
+    font-size: .92rem;
+}
+
+.notice-card {
+    min-height: auto;
+    margin-top: 1.4rem;
+    padding: 1.5rem 1.7rem;
+}
+
+.notice-title {
+    color: #B9A5FF;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    margin-bottom: .65rem;
+}
+
+.notice-text {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: .45rem;
+}
+
+.notice-sub {
+    color: #A5A1B2;
+    font-size: .86rem;
+    line-height: 1.6;
+}
+
+/* 3. 버튼 및 입력창 */
+:is(.stButton, .stFormSubmitButton) > button {
+    background: #8F70F5;
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 700;
+    min-height: 2.7rem;
+}
+
+:is(.stButton, .stFormSubmitButton) > button:hover {
+    background: #A48CFF;
+    color: #FFFFFF;
+    border: 0;
+}
+
+[data-testid="stBaseButton-secondary"],
+.stPageLink a {
+    border-radius: 10px;
+}
+
+:is([data-testid="stTextInput"], [data-testid="stTimeInput"]) input {
+    background: #1D1A29;
+    border-color: #403752;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+
+[data-testid="stSelectbox"] > div > div {
+    background: #1D1A29;
+    border-color: #403752;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: #39304D;
+    border-radius: 14px;
+}
+
+.stAlert {
+    border-radius: 12px;
+}
+
+/* 4. 사이드바 */
+[data-testid="stSidebar"] {
+    background: #171421;
+    border-right: 1px solid #302941;
+}
+
+/* 5. PC 전용 디자인 */
+@media (min-width: 769px) {
+    section[data-testid="stSidebar"] {
+        width: 340px !important;
+        min-width: 340px !important;
+    }
+}
+
+@media screen and (min-width: 769px) {
+    :is(
+        [data-testid="stSidebarCollapsedControl"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"]
+    ) {
+        background: #8F70F5 !important;
+        color: #FFFFFF !important;
+        border-radius: 10px !important;
+    }
+
+    :is(
+        [data-testid="stSidebarCollapsedControl"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"]
+    ) * {
+        color: #FFFFFF !important;
+    }
+}
+
+/* 6. 모바일 홈 화면 */
+@media screen and (max-width: 768px) {
+    [data-testid="stMainBlockContainer"]:has(.mobile-home-brand.mobile-dark-brand) {
+        padding-top: 4rem !important;
+    }
+
+    .mobile-home-brand.mobile-dark-brand {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 0 18px !important;
+        border-bottom: 1px solid #39304D !important;
+    }
+
+    .mobile-home-brand.mobile-dark-brand img {
+        width: 48px !important;
+        height: 48px !important;
+        object-fit: contain;
+    }
+
+    .mobile-dark-brand .university-name {
+        color: #FFFFFF !important;
+        font-size: 23px;
+        font-weight: 800;
+    }
+
+    .mobile-dark-brand .university-english {
+        color: #C4B5FD !important;
+        font-size: 10px;
+    }
+}
+
+/* 7. 시간표 페이지네이션 */
+.st-key-course_pagination button[kind="secondary"] {
+    background: #1D1A29 !important;
+    border: 1px solid #403752 !important;
+    color: #C4B5FD !important;
+}
+
+.st-key-course_pagination button[kind="secondary"] p {
+    color: #C4B5FD !important;
+}
+
+.st-key-course_pagination button[kind="primary"] {
+    background: #9B7BFF !important;
+    border: 1px solid #9B7BFF !important;
+    color: #FFFFFF !important;
+}
+
+.st-key-course_pagination button[kind="primary"] p {
+    color: #FFFFFF !important;
+}
+
+/* 8. 빈 강의실 상태 표시 */
+.empty-room-status {
+    color: #82D6B5 !important;
+    font-weight: 600;
+}
